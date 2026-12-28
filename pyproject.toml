@@ -1,0 +1,20 @@
+[project]
+name = "agent-usage-lakehouse"
+version = "0.1.0"
+description = "Spark and Delta Lake pipeline that turns messy AI assistant events into product metrics, checked against known answers"
+requires-python = ">=3.11"
+dependencies = ["pyspark==4.0.1", "delta-spark==4.0.0", "duckdb>=1.1", "numpy", "pandas", "pyarrow"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyyaml"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["lakehouse"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning", "ignore:The copy keyword"]

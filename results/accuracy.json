@@ -1,0 +1,66 @@
+{
+ "full pipeline": {
+  "active people": 0.000445423855963991,
+  "suggestions shown": 0.0006547252032219645,
+  "suggestions kept": 0.0014424024821775088,
+  "agent cost": 0.002272194984574181,
+  "activation rate": 0.0003547747173438076,
+  "week 1 retention": 3.739077337902093e-05
+ },
+ "without dedupe": {
+  "active people": 0.000445423855963991,
+  "suggestions shown": 0.0599082228978149,
+  "suggestions kept": 0.08201088398666408,
+  "agent cost": 0.07928383603891587,
+  "activation rate": 0.01309355288497679,
+  "week 1 retention": 3.739077337902093e-05
+ },
+ "without late": {
+  "active people": 0.00043370217554388596,
+  "suggestions shown": 0.02309625500650969,
+  "suggestions kept": 0.04375831086219497,
+  "agent cost": 0.04602091363689483,
+  "activation rate": 0.011568610964202006,
+  "week 1 retention": 2.3788629006601105e-05
+ },
+ "without clock": {
+  "active people": 0.007583927231807952,
+  "suggestions shown": 0.006246182455098159,
+  "suggestions kept": 0.006785073135587316,
+  "agent cost": 0.009390241466479585,
+  "activation rate": 0.0003547747173438076,
+  "week 1 retention": 0.0005768755999565864
+ },
+ "without schema": {
+  "active people": 0.000445423855963991,
+  "suggestions shown": 0.0006547252032219645,
+  "suggestions kept": 0.542553838080315,
+  "agent cost": 0.5421542999954992,
+  "activation rate": 0.39168041821010313,
+  "week 1 retention": 3.739077337902093e-05
+ },
+ "without identity": {
+  "active people": 0.22451706676669167,
+  "suggestions shown": 0.0008067046634579546,
+  "suggestions kept": 0.0010080510666810956,
+  "agent cost": 0.0019546988603042492,
+  "activation rate": 0.4727899749762983,
+  "week 1 retention": 0.4777430909871647
+ },
+ "without bots": {
+  "active people": 0.0008849868717179294,
+  "suggestions shown": 0.03879116808639368,
+  "suggestions kept": 0.0014424024821775088,
+  "agent cost": 0.002272194984574164,
+  "activation rate": 0.0028717583644449285,
+  "week 1 retention": 0.002211123638253011
+ },
+ "no fixes": {
+  "active people": 0.19378868154538634,
+  "suggestions shown": 0.03220115377258672,
+  "suggestions kept": 0.5505530197800373,
+  "agent cost": 0.5520972226326201,
+  "activation rate": 0.6868570935404847,
+  "week 1 retention": 0.4743770439793412
+ }
+}

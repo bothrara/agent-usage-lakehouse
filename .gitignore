@@ -1,0 +1,12 @@
+.venv/
+.venv-airflow/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+data/
+results_small/
+spark-warehouse/
+metastore_db/
+derby.log
+airflow_home/
+.DS_Store

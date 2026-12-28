@@ -1,0 +1,37 @@
+# What each gold table means. tests/test_metrics_doc.py fails if a column is missing here.
+gold.daily_usage:
+  grain: one row per event day (UTC, corrected client clock)
+  event_date: day the event really happened, not the day it arrived
+  active_people: distinct people with any event; a device counts as its owner once anyone signs in on it
+  shown: suggestions displayed
+  accepted: suggestions the person accepted
+  kept: accepted and not undone within 60 seconds
+  kept_rate: kept / shown
+gold.daily_agent:
+  grain: one row per day and agent
+  event_date: day the run started
+  agent: agent name
+  runs: agent runs started
+  succeeded: runs that finished with status ok
+  cost_usd: input and output tokens at list price; runs that never reported back count as 0
+  cost_per_success: cost of all runs / succeeded
+  p95_ms: 95th percentile duration of finished runs
+gold.person_activation:
+  grain: one row per person
+  person_id: signed-in user, or the device if nobody ever signed in on it
+  account_id: customer account
+  first_ts: first event, epoch milliseconds
+  activated: kept at least 3 suggestions in the first 7 days
+gold.weekly_retention:
+  grain: one row per cohort week and week number
+  cohort_week: Monday of the person's first active week
+  week_n: weeks since the cohort week
+  people: people of the cohort active in that week
+gold.capability_usefulness:
+  grain: one row per capability and surface
+  capability: grammar, rewrite, tone, reply_draft or summarize
+  surface: browser, docs, mail or desktop
+  shown: suggestions displayed
+  accept_rate: accepted / shown
+  kept_rate: kept / shown
+  p95_latency_ms: 95th percentile time to show the suggestion
